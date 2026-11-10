@@ -21,7 +21,7 @@ public class Pila {
             System.out.println("Pila esta vacia");
         }
     }
-
+    
     void Insertar() {
         VerificarLleno();
 
@@ -58,7 +58,6 @@ public class Pila {
         }
     }
 
-    // Metodo principal
     public static void main(String[] args) {
         Pila objeto = new Pila();
         Scanner teclado = new Scanner(System.in);
