@@ -45,9 +45,11 @@ public class Cola {
         } else {
             System.out.println("Elementos de la cola:");
 
-            for (int i = frente; i <= finalCola; i++) {
-                System.out.println(ArregloCola[i]);
+            for (int i = finalCola; i >= frente; i--) {
+                System.out.print("[" + ArregloCola[i] + "]");
             }
+
+            System.out.println();
         }
     }
 
@@ -66,6 +68,7 @@ public class Cola {
             opcion = entrada.nextInt();
 
             switch (opcion) {
+
                 case 1:
                     Insertar();
                     break;
